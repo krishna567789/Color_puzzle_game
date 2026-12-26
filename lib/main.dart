@@ -33,7 +33,7 @@ Future<void> main() async {
   // the content set is in this group too: it already serves from the copy
   // compiled into the binary, so a bundle read that fails or arrives late can
   // never leave a screen with nothing to show.
-  await Future.wait([
+  await Future.wait(                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        [
     ContentRepository.refresh(),
     AudioService.init(),
     AdManager.init(),
